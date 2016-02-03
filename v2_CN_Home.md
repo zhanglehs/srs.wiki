@@ -6,7 +6,7 @@
 <h2>
 <a id="user-content-downloading" class="anchor" href="#downloading" aria-hidden="true"><svg aria-hidden="true" class="octicon octicon-link" height="16" role="img" version="1.1" viewbox="0 0 16 16" width="16"><path d="M4 9h1v1h-1c-1.5 0-3-1.69-3-3.5s1.55-3.5 3-3.5h4c1.45 0 3 1.69 3 3.5 0 1.41-0.91 2.72-2 3.25v-1.16c0.58-0.45 1-1.27 1-2.09 0-1.28-1.02-2.5-2-2.5H4c-0.98 0-2 1.22-2 2.5s1 2.5 2 2.5z m9-3h-1v1h1c1 0 2 1.22 2 2.5s-1.02 2.5-2 2.5H9c-0.98 0-2-1.22-2-2.5 0-0.83 0.42-1.64 1-2.09v-1.16c-1.09 0.53-2 1.84-2 3.25 0 1.81 1.55 3.5 3 3.5h4c1.45 0 3-1.69 3-3.5s-1.5-3.5-3-3.5z"></path></svg></a>Downloading</h2>
 
-<p>SRS发布版本提供安装包下载，请访问<a href="http://ossrs.net"><strong>ossrs.net</strong></a>。若您需要自己编译SRS，请参考<a class="internal present" href="/ossrs/srs/wiki/v2_CN_Build">编译SRS</a>。</p>
+<p>SRS发布版本提供安装包下载，请访问<a href="http://ossrs.net"><strong>ossrs.net</strong></a>。若您需要自己编译SRS，请参考<a class="internal present" href="/zhanglehs/srs/wiki/v2_CN_Build">编译SRS</a>。</p>
 
 <p>SRS主要运行在Linux系统上，譬如Centos和Ubuntu，包括x86、x86-64、ARM和MIPS。MacOS支持代码编辑和编译。其他Unix-like系统不支持，SRS也不支持Windows系统。SRS的系统偏好主要是由于<a href="https://github.com/winlinvip/state-threads">state-threads</a>导致的，它极大的简化了服务器在复杂协议的处理。</p>
 
