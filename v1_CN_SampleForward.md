@@ -21,7 +21,7 @@
 
 <div class="highlight highlight-source-shell"><pre>git pull</pre></div>
 
-<p><strong>第二步，编译SRS。</strong>详细参考<a href="v1_CN_Build">Build</a></p>
+<p><strong>第二步，编译SRS。</strong>详细参考<a href="v2_CN_Build">Build</a></p>
 
 <div class="highlight highlight-source-shell"><pre>./configure --disable-all --with-ssl <span class="pl-k">&amp;&amp;</span> make</pre></div>
 
