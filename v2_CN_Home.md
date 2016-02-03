@@ -29,7 +29,7 @@
 <li>
 <a href="https://github.com/simple-rtmp-server/srs/tree/2.0release#releases">Releases</a>: SRS目前已经发布的版本。</li>
 <li>
-<a class="internal present" href="/ossrs/srs/wiki/v2_CN_Docs">Docs</a>: SRS的详细文档。</li>
+<a class="internal present" href="/zhanglehs/srs/wiki/v2_CN_Docs">Docs</a>: SRS的详细文档。</li>
 </ul>
 
 <p><strong><em>Deployment Guides:</em></strong></p>
