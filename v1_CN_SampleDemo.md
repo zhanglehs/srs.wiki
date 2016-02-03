@@ -23,7 +23,7 @@
 
 <div class="highlight highlight-source-shell"><pre>git pull</pre></div>
 
-<p><strong>第三步，编译SRS。</strong>详细参考<a href="v1_CN_Build">Build</a></p>
+<p><strong>第三步，编译SRS。</strong>详细参考<a href="v2_CN_Build">Build</a></p>
 
 <div class="highlight highlight-source-shell"><pre>bash scripts/build.sh</pre></div>
 
