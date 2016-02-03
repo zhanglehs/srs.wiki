@@ -15,7 +15,7 @@
 
 <ul>
 <li><a href="https://github.com/simple-rtmp-server/srs/wiki/v2_EN_Home">SRS 2.0 English</a></li>
-<li><a href="https://github.com/zhanglehs/srs/wiki/v2_CN_Home">SRS 2.0 Chinese</a></li>
+<li><a href="wiki/v2_CN_Home">SRS 2.0 Chinese</a></li>
 </ul>
 
 <h2>
